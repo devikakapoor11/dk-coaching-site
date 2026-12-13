@@ -54,7 +54,12 @@
       "sameAs": [
         "https://www.instagram.com/dkcoaching_/"
       ],
-      "slogan": "Living by design, not by default."
+      "slogan": "Living by design, not by default.",
+      "makesOffer": [
+        { "@type": "Offer", "name": "Clarity Intensive, one 90 minute coaching session", "price": "250", "priceCurrency": "GBP", "url": "https://dkcoaching.co.uk/clarity-intensive" },
+        { "@type": "Offer", "name": "The Pivot Pack, three career change coaching sessions", "price": "550", "priceCurrency": "GBP", "url": "https://dkcoaching.co.uk/pivot-pack" },
+        { "@type": "Offer", "name": "Self by Design, three month one to one coaching programme", "price": "1500", "priceCurrency": "GBP", "url": "https://dkcoaching.co.uk/life-design-inside-out" }
+      ]
     },
     {
       "@type": "Person",
@@ -631,7 +636,9 @@
   .pitch-right{padding:2rem !important;}
   .pitch-right h3{font-size:1.1rem !important;}
   .lp-hero .section-label{justify-content:center;}
-  .lp-hero-inner{text-align:center;}
+  .lp-hero-inner{text-align:center;min-width:0;width:100%;}
+  .lp-hero .btn-outline,.lp-hero .btn-terracotta{white-space:normal !important;max-width:100%;box-sizing:border-box;}
+  .lp-hero .btn-terracotta{margin-bottom:1rem !important;}
   .lp-hero p{margin-left:auto;margin-right:auto;}
   .lp-hero .btn-terracotta{display:inline-block;}
   .lp-testimonial{padding:2.5rem 1.5rem;}
@@ -8968,8 +8975,36 @@ to{transform:translateX(-50%)}}
 <li>The Pivot Pack, &pound;550, three sessions.</li>
 <li>Three month programme, &pound;1,500, six coaching sessions plus one strategy session.</li>
 </ul>
+<h2>Who she helps</h2>
+<p>People who are changing career, have been made redundant, or are going freelance, and people who look fine on paper and know something has to change.</p>
+<h2>Read more</h2>
+<ul>
+<li><a href="/read/">Plain text versions of every main page and blog post</a></li>
+<li><a href="/read/about.html">About Devika Kapoor</a></li>
+<li><a href="/read/self-by-design.html">Self by Design™ | 1:1 Life Design Coaching</a></li>
+<li><a href="/read/life-design-inside-out.html">Self by Design™ | 3 Months, £1,500</a></li>
+<li><a href="/read/clarity-intensive.html">Life Design Clarity Intensive | £250</a></li>
+<li><a href="/read/pivot-pack.html">The Pivot Pack | 3 Coaching Sessions, £550</a></li>
+<li><a href="/read/work-by-design-coaching.html">Work by Design™ | Coaching for Freelancers</a></li>
+<li><a href="/read/work-by-design.html">Work by Design™ | Workshops &amp; Speaking</a></li>
+<li><a href="/read/testimonials.html">Testimonials</a></li>
+<li><a href="/read/design-your-2027.html">How to Design Your 2027, Instead of Making Resolutions You Drop by February</a></li>
+<li><a href="/read/made-redundant-what-next.html">Made Redundant? What to Do Next, Before You Rush Into the Next Job</a></li>
+<li><a href="/read/career-coach-or-life-design-coach.html">I Help People With Their Careers. I'm Not a Career Coach.</a></li>
+<li><a href="/read/career-change-at-40.html">Too Late to Change Career at 40 or 50? You're Starting From Experience, Not From Scratch</a></li>
+<li><a href="/read/what-ive-learned-coaching-100-freelancers.html">What I've Learned From Coaching Over 100 Freelancers</a></li>
+<li><a href="/read/september-reset.html">September is the year's second January</a></li>
+<li><a href="/read/change-career-dont-know-what-you-want.html">How to Change Career When You Don't Know What You Want</a></li>
+<li><a href="/read/career-change-at-30.html">Career Change at 30: Why It's Not Too Late (and How to Actually Do It)</a></li>
+<li><a href="/read/work-by-design-development-is-infrastructure.html">Work by Design: the people delivering your brand deserve better than a training day</a></li>
+<li><a href="/read/what-resident-development-actually-is.html">What Resident Development Actually Is</a></li>
+<li><a href="/read/how-i-operate.html">I Didn't Know What I Needed Until I Understood How I Operate</a></li>
+<li><a href="/read/stop-living-by-default.html">Stop Living by Default. Start Designing Your Life with Intention.</a></li>
+<li><a href="/read/personal-operating-system.html">You Don't Need More Discipline. You Need to Understand Your Personal Operating System.</a></li>
+<li><a href="/read/what-is-a-life-design-coach.html">What Is a Life Design Coach and Do You Actually Need One?</a></li>
+</ul>
 <h2>Contact</h2>
-<p>Book an Introductory Call at dkcoaching.co.uk or email devika@dkcoaching.co.uk. Serving Manchester and Greater Manchester, and working remotely across the United Kingdom.</p>
+<p><a href="https://calendly.com/devika-dkcoaching/introductory-call">Book a free 30-minute Introductory Call</a> or email devika@dkcoaching.co.uk. Serving Manchester and Greater Manchester, and working remotely across the United Kingdom.</p>
 </noscript>
 <div id="root"></div>
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
@@ -9037,7 +9072,7 @@ window.dkMarkdown = function (md) {
       list = [];
     }
   };
-  const inline = t => t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  const inline = t => t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2" style="color:#A8522A;text-decoration:underline">$1</a>');
   for (let raw of lines) {
     const l = raw.replace(/\s+$/, '');
     if (l.trim() === '') {
@@ -9078,6 +9113,7 @@ window.dkMarkdown = function (md) {
   }
   flushP();
   flushL();
+  if (!out.join('').includes('/introductory-call')) out.push('<p>If this sounds like where you are, let\'s talk it through. The first call is free and takes 30 minutes.</p>', '<p><a class="btn-terracotta" href="https://calendly.com/devika-dkcoaching/introductory-call" target="_blank" rel="noopener noreferrer">Book an Introductory Call</a></p>');
   return out.join('\n');
 };
 /* DK Coaching, shared site chrome (Nav, Footer, mobile sticky bar).
@@ -9417,7 +9453,15 @@ function HomePage() {
       fontSize: '0.85rem',
       opacity: 0.8
     }
-  }, "5-star Google reviews \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "https://g.page/r/CTfwKXZvuus9EAE",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'inherit',
+      textDecoration: 'underline'
+    }
+  }, "5-star Google reviews"), " \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
     href: CALENDLY,
     className: "btn-terracotta",
     target: "_blank",
@@ -9476,7 +9520,15 @@ function AboutPage() {
     className: "story-value-card"
   }, /*#__PURE__*/React.createElement("h3", null, "Design"), /*#__PURE__*/React.createElement("p", null, "A life, a career or a next step that fits who you are now."))), /*#__PURE__*/React.createElement("p", {
     className: "story-values-label"
-  }, "The proof"), /*#__PURE__*/React.createElement("p", null, "100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio \xB7 Merseyrail \xB7 5-star Google reviews"), /*#__PURE__*/React.createElement("p", {
+  }, "The proof"), /*#__PURE__*/React.createElement("p", null, "100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio \xB7 Merseyrail \xB7 ", /*#__PURE__*/React.createElement("a", {
+    href: "https://g.page/r/CTfwKXZvuus9EAE",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'inherit',
+      textDecoration: 'underline'
+    }
+  }, "5-star Google reviews")), /*#__PURE__*/React.createElement("p", {
     className: "story-values-label"
   }, "Who I work with"), /*#__PURE__*/React.createElement("p", null, "People in the middle of a change: a career that looks right on paper but doesn't feel like yours, a pivot you keep putting off, or a freelance life that needs a shape."))), /*#__PURE__*/React.createElement("section", {
     className: "about-final-cta reveal",
@@ -9800,7 +9852,7 @@ function SelfByDesignPage() {
   }, "Start With a Conversation")), /*#__PURE__*/React.createElement(MobileSticky, {
     title: "Free Introductory Call",
     sub: "Free 30-min Introductory Call",
-    cta: "Book an Introductory Call"
+    cta: "Book a call"
   }));
 }
 
@@ -10462,7 +10514,15 @@ function ClarityIntensivePage() {
       fontSize: '0.85rem',
       opacity: 0.8
     }
-  }, "5-star Google reviews \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "https://g.page/r/CTfwKXZvuus9EAE",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'inherit',
+      textDecoration: 'underline'
+    }
+  }, "5-star Google reviews"), " \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
     href: CALENDLY,
     className: "btn-light",
     target: "_blank",
@@ -10560,7 +10620,15 @@ function PivotPackPage() {
       fontSize: '0.85rem',
       opacity: 0.8
     }
-  }, "5-star Google reviews \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "https://g.page/r/CTfwKXZvuus9EAE",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'inherit',
+      textDecoration: 'underline'
+    }
+  }, "5-star Google reviews"), " \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
     href: CALENDLY,
     className: "btn-light",
     target: "_blank",
@@ -10676,7 +10744,15 @@ function LifeDesignInsideOutPage() {
       fontSize: '0.85rem',
       opacity: 0.8
     }
-  }, "5-star Google reviews \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "https://g.page/r/CTfwKXZvuus9EAE",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'inherit',
+      textDecoration: 'underline'
+    }
+  }, "5-star Google reviews"), " \xB7 100+ freelancers coached \xB7 King's Trust \xB7 Catch22 \xB7 Reform Radio"), /*#__PURE__*/React.createElement("a", {
     href: CALENDLY,
     className: "btn-light",
     target: "_blank",
